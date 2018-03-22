@@ -1,4 +1,4 @@
-* Home
+* [Home](../wiki)
 * [MKVFile](../wiki/MKVFile)
-* MKVTrack
-* Timestamp
+* [MKVTrack](../wiki/MKVTrack)
+* [Timestamp](../wiki/Timestamp)
