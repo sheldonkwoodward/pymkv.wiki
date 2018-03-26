@@ -1,4 +1,4 @@
-- `Home <../wiki>`_
+- `pymkv <../wiki>`_
 - `MKVFile <../wiki/MKVFile>`_
 - `MKVTrack <../wiki/MKVTrack>`_
 - `Timestamp <../wiki/Timestamp>`_
