@@ -1,1 +1,3 @@
 Welcome to the pymkv wiki!
+
+The pymkv module consists of three main classes: - `MKVFile <../wiki/MKVFile>`_, `MKVTrack <../wiki/MKVTrack>`_, `Timestamp <../wiki/Timestamp>`_. These three classes can be used to execute many general operations of mkvmerge. There is also a Timestamp class that is used primarily for splitting MKV files.
