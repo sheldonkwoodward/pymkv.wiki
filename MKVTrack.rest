@@ -13,9 +13,9 @@ track_name (str, optional)
 language (str, optional)
   See *language* property.
 default_track (bool, optional)
-  Determines if the track should be the default track of its type when muxed into an MKV file.
+  See *default_track* property.
 forced_track (bool, optional)
-  Determines if the track should be a forced track when muxed into an MKV file.
+  See *forced_track* property.
 
 Properties
 ==========
@@ -31,3 +31,15 @@ track_codec (str)
   Reads the track codec. **Cannot be set.**
 track_type (str)
   Reads the track type. **Cannot be set.**
+default_track (bool)
+  Determines if the track should be the default track of its type when muxed into an MKV file.
+forced_track (bool)
+  Determines if the track should be a forced track when muxed into an MKV file.
+no_chapters (bool)
+  Determines if built-in chapters should be included when muxed.
+no_global_tags (bool)
+  Determines if built-in global tags should be included when muxed.
+no_track_tags (bool)
+  Determines if built-in track tags should be included when muxed.
+no_attachments (bool)
+  Determines if built-in attachments should be included when muxed.
