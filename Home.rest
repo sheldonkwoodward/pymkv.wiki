@@ -5,6 +5,11 @@ The general process for using pymkv is to create an `MKVFile <../wiki/MKVFile>`_
 ========
 Examples
 ========
-```
-    abc
-```
+Create a New MKVFile
+--------------------
+::
+
+  mkv = MKVFile()
+  mkv.add_track('path/to/track.h264')
+  mkv.add_track(MKVTrack('path/to/another/track.aac'))
+  mkv.mux('path/to/output.mkv')
