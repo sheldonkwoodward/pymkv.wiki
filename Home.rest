@@ -5,8 +5,8 @@ The general process for using pymkv is to create an `MKVFile <../wiki/MKVFile>`_
 ========
 Examples
 ========
-Create a New MKVFile
---------------------
+Create and mux a new MKVFile
+----------------------------
 ::
 
   mkv = MKVFile()
