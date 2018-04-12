@@ -19,6 +19,8 @@ forced_track (bool, optional)
 
 Properties
 ==========
+mkvmerge_path (str)
+  Path to mkvmerge. Should be set if mkvmerge is not in $PATH.
 file_path (str)
   Path to the track file. This can also be an MKV where the *track_id* is the track represented in the MKV. Setting this property will reset *track_id* to 0.
 track_id (int)
