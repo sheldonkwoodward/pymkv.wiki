@@ -1,4 +1,4 @@
-The MKVTrack class represents a track within an MKV.
+The MKVTrack class represents a track to be used while muxing an MKV. MKVTracks represent a standalone track file, such as a '.h264' or a '.aac' file, or they represent one track within an MKV. pymkv attempts to isolate the track information from the other parts of its MKV, this allows them to be used as if they are standalone tracks.
 
 Constructor
 ===========
@@ -45,3 +45,21 @@ no_track_tags (bool)
   Determines if built-in track tags should be included when muxed.
 no_attachments (bool)
   Determines if built-in attachments should be included when muxed.
+
+Examples
+========
+New track from track file
+-------------------------
+::
+
+  track = MKVTrack('path/to/track.h264')  # create track from file
+  track.track_name = 'Some Name'  # set track name
+  track.language = 'eng'  # set track language
+
+New track from MKV
+------------------
+::
+
+  track = MKVTrack('path/to/MKV.mkv', track_id=1)  # represents track 1 from the MKV
+  track.no_global_tags = True  # exclude global tags existing in the MKV from the new track
+  
