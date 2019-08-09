@@ -20,7 +20,9 @@ Following are examples of what pymkv can do.
 
 ## Create and mux a new MKVFile
 
-    mkv = MKVFile()
-    mkv.add_track('path/to/track.h264')
-    mkv.add_track(MKVTrack('path/to/another/track.aac'))
-    mkv.mux('path/to/output.mkv')
+```
+mkv = MKVFile()
+mkv.add_track('path/to/track.h264')
+mkv.add_track(MKVTrack('path/to/another/track.aac'))
+mkv.mux('path/to/output.mkv')
+```
