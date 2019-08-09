@@ -17,12 +17,35 @@ The general process for using pymkv is to create an
 Following are examples of what pymkv can do.
 
 # Examples
+Below are a few basic examples of how pymkv can be used.
 
-## Create and mux a new MKVFile
-
+## Create and mux a new MKV
 ```
 mkv = MKVFile()
 mkv.add_track('path/to/track.h264')
 mkv.add_track(MKVTrack('path/to/another/track.aac'))
 mkv.mux('path/to/output.mkv')
+```
+
+## Generate a command to mux an MKV
+```
+mkv = MKVFile()
+mkv.add_track('path/to/track.h264')
+mkv.add_track(MKVTrack('path/to/another/track.aac'))
+mkv.command('path/to/output.mkv')
+```
+
+## Import an existing MKV and remove a track
+```
+mkv = MKVFile('path/to/file.mkv')
+mkv.remove_track(0)
+mkv.mux('path/to/output.mkv')
+```
+
+## Combine the tracks from two MKVs
+```
+mkv1 = MKVFile('path/to/file1.mkv')
+mkv2 = MKVFile('path/to/file2.mkv')
+mkv1.add_file(mkv2)
+mkv1.mux('path/to/output.mkv')
 ```
